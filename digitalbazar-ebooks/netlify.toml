@@ -1,0 +1,9 @@
+[[headers]]
+  for = "/kali/thank-you/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+[[headers]]
+  for = "/kali/files/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    Content-Disposition = "attachment"
